@@ -1,0 +1,25 @@
+# --- Build stage ---
+FROM golang:1.26-alpine@sha256:0178a641fbb4858c5f1b48e34bdaabe0350a330a1b1149aabd498d0699ff5fb2 AS builder
+
+WORKDIR /app
+
+COPY go.mod go.sum ./
+RUN go mod download
+
+COPY cmd/ cmd/
+COPY css/ css/
+COPY data/ data/
+COPY internal/ internal/
+COPY js/ js/
+COPY public/ public/
+
+RUN go run ./cmd/build-assets
+
+RUN go run ./cmd/generate
+
+# --- Caddy stage ---
+FROM caddy:2.11.4-alpine@sha256:5f5c8640aae01df9654968d946d8f1a56c497f1dd5c5cda4cf95ab7c14d58648
+COPY deploy/Caddyfile /etc/caddy/Caddyfile
+COPY --from=builder /app/build /usr/share/caddy
+
+EXPOSE 80

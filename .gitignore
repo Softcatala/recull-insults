@@ -1,0 +1,10 @@
+*.doc
+*.docx
+*.local.json
+*.min.css
+*.min.js
+/build/
+/insults
+/scripts/**/*.html
+/tmp/
+node_modules

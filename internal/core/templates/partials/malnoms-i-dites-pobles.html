@@ -1,0 +1,98 @@
+<section class="content">
+    <h2>Malnoms dels habitants dels pobles i refranys negatius</h2>
+    <div class="search search-malnoms">
+        <div class="search-box">
+            <label for="search-lloc">Poble o comarca</label>
+            <div class="search-form" data-search="lloc">
+                <input id="search-lloc" type="search" placeholder="Cerca un lloc..." autocomplete="off" autocapitalize="off">
+            </div>
+        </div>
+        <div class="search-box">
+            <label for="search-malnom">Malnom</label>
+            <div class="search-form" data-search="malnom">
+                <input id="search-malnom" type="search" placeholder="Cerca un malnom..." autocomplete="off" autocapitalize="off">
+            </div>
+        </div>
+        <div class="search-box">
+            <label for="search-dita">Refrany</label>
+            <div class="search-form" data-search="dita">
+                <input id="search-dita" type="search" placeholder="Cerca un refrany..." autocomplete="off" autocapitalize="off">
+            </div>
+        </div>
+    </div>
+    {{ range $i, $e := .MalnomsEntries }}
+        {{ if $e.Parent }}
+            <div class="malnoms-entry" id="entry-{{ $i }}">
+                <h4>{{ $e.Name | paren }}</h4>
+                {{ if $e.Malnoms }}
+                <div class="entry-field">
+                    <span class="field-label">Gentilici</span>
+                    <ul class="malnoms-list">
+                        {{ range $e.Malnoms }}<li>{{ . | bracket }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.MalnomsPobl }}
+                <div class="entry-field">
+                    <span class="field-label">Població</span>
+                    <ul class="malnoms-list">
+                        {{ range $e.MalnomsPobl }}<li>{{ . | bracket }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.Dites }}
+                <div class="entry-field">
+                    <span class="field-label">Refrany</span>
+                    <ul class="dites-list">
+                        {{ range $e.Dites }}<li><em>{{ . | bracket }}</em></li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.Notes }}
+                <div class="entry-field">
+                    <span class="field-label">Nota</span>
+                    <ul class="dites-list">
+                        {{ range $e.Notes }}<li><small>{{ . }}</small></li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+            </div>
+        {{ else }}
+            <h3 class="malnoms-region" id="entry-{{ $i }}">{{ $e.Name | paren }}</h3>
+            {{ if $e.Malnoms }}
+            <div class="entry-field">
+                <span class="field-label">Gentilici</span>
+                <ul class="malnoms-list">
+                    {{ range $e.Malnoms }}<li>{{ . | bracket }}</li>{{ end }}
+                </ul>
+            </div>
+            {{ end }}
+            {{ if $e.MalnomsPobl }}
+            <div class="entry-field">
+                <span class="field-label">Població</span>
+                <ul class="malnoms-list">
+                    {{ range $e.MalnomsPobl }}<li>{{ . | bracket }}</li>{{ end }}
+                </ul>
+            </div>
+            {{ end }}
+            {{ if $e.Dites }}
+            <div class="entry-field">
+                <span class="field-label">Refrany</span>
+                <ul class="dites-list">
+                    {{ range $e.Dites }}<li><em>{{ . | bracket }}</em></li>{{ end }}
+                </ul>
+            </div>
+            {{ end }}
+            {{ if $e.Notes }}
+            <div class="entry-field">
+                <span class="field-label">Nota</span>
+                <ul class="dites-list">
+                    {{ range $e.Notes }}<li><small>{{ . | bracket }}</small></li>{{ end }}
+                </ul>
+            </div>
+            {{ end }}
+        {{ end }}
+    {{ end }}
+</section>
+<a href="#" id="back-to-top" aria-label="Tornar a dalt"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="21" x2="12" y2="3"/><polyline points="5 10 12 3 19 10"/></svg></a>
+<script src="/js/search-malnoms-i-dites-pobles.min.js" async></script>

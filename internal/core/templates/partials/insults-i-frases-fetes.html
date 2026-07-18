@@ -1,0 +1,95 @@
+<section class="content">
+    <h2>Insults i frases fetes</h2>
+    <div class="search-insults">
+        <div class="search-box">
+            <label for="search-mots">Mots i locucions</label>
+            <div class="search-form">
+                <input id="search-mots" type="search" placeholder="Cerca mots i locucions..." autocomplete="off" autocapitalize="off">
+            </div>
+        </div>
+        <div class="search-box">
+            <label for="search-frases">Frases fetes</label>
+            <div class="search-form">
+                <input id="search-frases" type="search" placeholder="Cerca frases fetes i refranys..." autocomplete="off" autocapitalize="off">
+            </div>
+        </div>
+    </div>
+    <details class="insults-index">
+        <summary></summary>
+        <nav>
+            {{ range $i, $e := .InsultsEntries }}
+                <a href="#entry-{{ $i }}" class="index-level-{{ $e.Level }}">{{ $e.Name }}</a>
+            {{ end }}
+        </nav>
+    </details>
+    {{ range $i, $e := .InsultsEntries }}
+        {{ if eq $e.Type "section" }}
+            <h3 class="insults-section" id="entry-{{ $i }}">{{ $e.Name }}</h3>
+        {{ else if eq $e.Type "subsection" }}
+            <h4 class="insults-subsection" id="entry-{{ $i }}">{{ $e.Name }}</h4>
+        {{ else }}
+            <div class="insults-entry" id="entry-{{ $i }}" data-level="{{ $e.Level }}">
+                <h5>{{ $e.Name | paren }}</h5>
+                {{ if $e.Mots }}
+                <div class="entry-field">
+                    <span class="field-label">Mots</span>
+                    <ul class="malnoms-list">
+                        {{ range $e.Mots }}<li>{{ . | bracket }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.Locucions }}
+                <div class="entry-field">
+                    <span class="field-label">Locucions</span>
+                    <ul class="malnoms-list">
+                        {{ range $e.Locucions }}<li>{{ . | bracket }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.MotsILocucions }}
+                <div class="entry-field">
+                    <span class="field-label">Mots i loc.</span>
+                    <ul class="malnoms-list">
+                        {{ range $e.MotsILocucions }}<li>{{ . | bracket }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.Adjectius }}
+                <div class="entry-field">
+                    <span class="field-label">Anar/estar</span>
+                    <ul class="malnoms-list">
+                        {{ range $e.Adjectius }}<li>{{ . | bracket }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.FrasesFetes }}
+                <div class="entry-field">
+                    <span class="field-label">Frases fetes</span>
+                    <ul class="dites-list">
+                        {{ range $e.FrasesFetes }}<li><em>{{ . | bracket }}</em></li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.FrasesAgafar }}
+                <div class="entry-field">
+                    <span class="field-label">Amb agafar</span>
+                    <ul class="dites-list">
+                        {{ range $e.FrasesAgafar }}<li><em>{{ . | bracket }}</em></li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+                {{ if $e.Refranys }}
+                <div class="entry-field">
+                    <span class="field-label">Refranys</span>
+                    <ul class="dites-list">
+                        {{ range $e.Refranys }}<li><em>{{ . | bracket }}</em></li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+
+            </div>
+        {{ end }}
+    {{ end }}
+</section>
+<a href="#" id="back-to-top" aria-label="Tornar a dalt"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="21" x2="12" y2="3"/><polyline points="5 10 12 3 19 10"/></svg></a>
+<script src="/js/search-insults-i-frases-fetes.min.js" async></script>
