@@ -5,23 +5,57 @@ formatters:
     - gofumpt
   settings:
     gofumpt:
-      extra-rules: true
+      extra:
+        group-params: true
 
 linters:
-  default: none
   enable:
     - bidichk
-    - errcheck
+    - bodyclose
+    - contextcheck
+    - errchkjson
+    - errorlint
     - gocritic
-    - govet
-    - ineffassign
     - misspell
     - modernize
     - nakedret
+    - nilerr
     - nilnil
     - noctx
     - nolintlint
-    - staticcheck
+    - revive
     - unconvert
     - unparam
     - wastedassign
+  settings:
+    revive:
+      confidence: 0.8
+      severity: warning
+      enable-all-rules: true
+      rules:
+        - name: add-constant
+          disabled: true
+        - name: cognitive-complexity
+          disabled: true
+        - name: cyclomatic
+          disabled: true
+        - name: line-length-limit
+          disabled: true
+        - name: function-length
+          disabled: true
+        - name: enforce-switch-style
+          disabled: true
+        - name: max-control-nesting
+          disabled: true
+        - name: nested-structs
+          disabled: true
+        - name: unhandled-error
+          # strings.Builder and bytes.Buffer writes never fail.
+          # They return error only to satisfy io.Writer interface.
+          arguments:
+            - 'strings\.Builder\.WriteString'
+            - 'strings\.Builder\.WriteRune'
+            - 'strings\.Builder\.Write'
+            - 'bytes\.Buffer\.WriteString'
+            - 'bytes\.Buffer\.WriteRune'
+            - 'bytes\.Buffer\.Write'

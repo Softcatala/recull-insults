@@ -145,20 +145,20 @@ func wrapBalanced(s string, includeParens bool) template.HTML {
 	i := 0
 	for i < len(runes) {
 		ch := runes[i]
-		var close rune
+		var closeRune rune
 		switch {
 		case includeParens && ch == '(':
-			close = ')'
+			closeRune = ')'
 		case ch == '[':
-			close = ']'
+			closeRune = ']'
 		}
-		if close != 0 {
+		if closeRune != 0 {
 			depth, j := 1, i+1
 			for j < len(runes) && depth > 0 {
 				switch runes[j] {
 				case ch:
 					depth++
-				case close:
+				case closeRune:
 					depth--
 				}
 				j++

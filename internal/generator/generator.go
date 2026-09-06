@@ -1,3 +1,4 @@
+// Package generator implements the static site generation logic.
 package generator
 
 import (
@@ -18,7 +19,7 @@ import (
 )
 
 const (
-	OutputDir = "build"
+	outputDir = "build"
 )
 
 // Options controls how the static site is generated.
@@ -38,12 +39,12 @@ func GenerateStaticSite() error {
 func GenerateStaticSiteWithOptions(options Options) error {
 	log.Println("Starting static site generation...")
 
-	err := os.RemoveAll(OutputDir)
+	err := os.RemoveAll(outputDir)
 	if err != nil {
 		return fmt.Errorf("failed to remove old output directory: %w", err)
 	}
 
-	err = os.MkdirAll(OutputDir, 0o755)
+	err = os.MkdirAll(outputDir, 0o755)
 	if err != nil {
 		return fmt.Errorf("failed to create output directory: %w", err)
 	}
@@ -67,7 +68,7 @@ func GenerateStaticSiteWithOptions(options Options) error {
 	}
 
 	log.Println("Copying assets...")
-	err = os.CopyFS(OutputDir, os.DirFS("public"))
+	err = os.CopyFS(outputDir, os.DirFS("public"))
 	if err != nil {
 		return fmt.Errorf("failed to copy assets: %w", err)
 	}
@@ -83,7 +84,7 @@ func GenerateStaticSiteWithOptions(options Options) error {
 	}
 
 	log.Println("Static site generation completed successfully.")
-	log.Printf("Output directory: %s\n", OutputDir)
+	log.Printf("Output directory: %s\n", outputDir)
 	return nil
 }
 
@@ -116,7 +117,7 @@ func generate404Page() error {
 
 // writeHTMLFile writes a rendered HTML page to the output directory.
 func writeHTMLFile(relativePath string, data core.PageData) error {
-	fullPath := filepath.Join(OutputDir, relativePath)
+	fullPath := filepath.Join(outputDir, relativePath)
 	err := os.MkdirAll(filepath.Dir(fullPath), 0o755)
 	if err != nil {
 		return err
@@ -153,7 +154,7 @@ func writeHTMLFile(relativePath string, data core.PageData) error {
 // compressFiles creates pre-compressed .gz and .br versions of compressible assets.
 func compressFiles() error {
 	var count int
-	err := filepath.WalkDir(OutputDir, func(path string, d fs.DirEntry, err error) error {
+	err := filepath.WalkDir(outputDir, func(path string, d fs.DirEntry, err error) error {
 		if err != nil {
 			return err
 		}

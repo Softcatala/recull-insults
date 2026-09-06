@@ -25,7 +25,7 @@ type InsultsEntry struct {
 	MotsILocucions []string `json:"mots i locucions"`
 }
 
-// Represents the data for rendering a page
+// PageData represents the data for rendering a page
 type PageData struct {
 	// PlainTextTitle is used for rendering the page title in the <title> tag.
 	PlainTextTitle string

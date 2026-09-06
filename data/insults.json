@@ -161,7 +161,7 @@
       "parent": "PETIT",
       "mots": [
         "aixaruc -uga",
-        "bóta (f)",
+        "bota (f)",
         "boterut -uda",
         "bòtil (m)",
         "botiló (m)",
@@ -233,7 +233,7 @@
         "bisbe (m)",
         "bocoi (m)",
         "bot (m)",
-        "bóta (f)",
+        "bota (f)",
         "botallut (m)",
         "botarga (m)",
         "boterut (m)",
@@ -324,7 +324,7 @@
         "massa de carn"
       ],
       "frases fetes": [
-        "No tenir forma sinó de bóta sardinera",
+        "No tenir forma sinó de bota sardinera",
         "Parèixer (una dona) una botifarra mal lligada",
         "Parèixer una botifarra sense fil",
         "Semblar la bomba del Torín [antic globus aerostàtic]",
@@ -405,7 +405,7 @@
         "Estar sec com unes banyes",
         "Estar sec com un gaig",
         "Estar sec com un os",
-        "Estar sec com un pregadéu",
+        "Estar sec com un pregadeu",
         "Estar sec com un tió",
         "Estar sec com una calavera",
         "Estar sec com una canya d'anar a pescar",
@@ -467,7 +467,7 @@
       "name": "Prim i desnerit",
       "parent": "PRIM",
       "mots": [
-        "aleluia (m i f)",
+        "al·leluia (m i f)",
         "arrancapins (m, iròn)",
         "desnerit -ida",
         "escanyolit -ida",
@@ -579,7 +579,7 @@
         "Lleig com un gripau",
         "Lleig com un Isop",
         "Lleig com un mal esperit",
-        "Lleig com un ós",
+        "Lleig com un os",
         "Lleig com un pecat",
         "Lleig com un pop",
         "Lleig com un voto a Déu",
@@ -666,7 +666,7 @@
         "boqueta de pinyonet (iròn)"
       ],
       "frases fetes": [
-        "Ser u de Boca-irent",
+        "Ser u de Bocairent",
         "Sort que té orelles, perquè si no la boca li faria el tomb!",
         "Tenir boca de serrà",
         "Tenir la boca com un calaix",
@@ -684,7 +684,7 @@
       "parent": "CABELL, PÈL",
       "mots": [
         "calb -a",
-        "calborota (m, arg jove cast)",
+        "calborota (m, arg jove, cast)",
         "motiló -ona",
         "pelat -ada",
         "pelaudàries (m, iròn)"
@@ -725,7 +725,7 @@
       ]
     },
     {
-      "name": "Pél blanc",
+      "name": "Pèl blanc",
       "parent": "CABELL, PÈL",
       "mots": [
         "canós -osa",
@@ -773,7 +773,7 @@
         "Dona peluda, dona esguerrada / home pelut, home esguerrat",
         "Ser més peluda que un cranc",
         "Ser més peluda que un mussol",
-        "Ser pelut com un ós"
+        "Ser pelut com un os"
       ]
     },
     {
@@ -1004,7 +1004,7 @@
       "parent": "1.2 PARTS DEL COS"
     },
     {
-      "name": "Dents gosses",
+      "name": "Dents grosses",
       "parent": "DENTS",
       "locucions": [
         "dents d'all",
@@ -1367,7 +1367,7 @@
         "ulls a la virulé"
       ],
       "frases fetes": [
-        "Portar la bicicleta (arg,) (els dos ulls morats)"
+        "Portar la bicicleta (arg) [els dos ulls morats]"
       ]
     },
     {
@@ -1408,7 +1408,7 @@
       "frases fetes": [
         "Acabar els torrons",
         "Anar de cul per terra",
-        "Estar a la última pregunta",
+        "Estar a l'última pregunta",
         "Estar ferit de l'ala",
         "Ser més de l'altre món que d'aquest",
         "Ser un cos mort"
@@ -1672,7 +1672,7 @@
       ]
     },
     {
-      "name": "Veu nassal",
+      "name": "Veu nasal",
       "parent": "VEU",
       "mots": [
         "narigós -osa",
@@ -2227,7 +2227,7 @@
         "bocaafarat (m)",
         "botiguer -a",
         "bramafams (m i f)",
-        "buitre (m, cast. arg)",
+        "buitre (m, cast, arg)",
         "cagaarestes (m i f)",
         "cagacebes (m)",
         "cagadur (m)",
@@ -2539,7 +2539,7 @@
         "vacil·lon -a (arg jove, cast)",
         "xuleta (m, cast)",
         "xulo (m, cast)",
-        "xungo-a (arg jove)"
+        "xungo -a (arg jove)"
       ],
       "locucions": [
         "as de bastos",
@@ -2647,7 +2647,7 @@
       "frases fetes": [
         "Anar a rampells",
         "Anar de flor en flor",
-        "Beata farinera, ara va endavant, ara va endarrera",
+        "Beata farinera, ara va endavant, ara va endarrere",
         "Cada vegada que pixa, muda d'intent",
         "Canviar de camisa [canviar de partit polític]",
         "Clavar-ne una al mall i l'altre a l'enclusa",
@@ -2724,7 +2724,7 @@
         "pocalatxa (o poca-alatxa) (m i f, arg)",
         "pocapena (m i f)",
         "pocavergonya (m i f)",
-        "poc-se-me'n-dóna (m i f)",
+        "poc-se-me'n-dona (m i f)",
         "poc-s'hi-val (m i f)",
         "poc-suc (m i f)",
         "sanfasó (m i f, gal)",
@@ -2793,7 +2793,7 @@
         "Tenir una barra més gruixuda que la de mar",
         "Tenir una figa molt grossa (o ben grossa)",
         "Tenir un morro que se'l trepitja",
-        "Tenir uns collons (o bemols, ronyons, etc) com un temple",
+        "Tenir uns collons (o bemols, ronyons, etc.) com un temple",
         "Tenir uns collons com un toro",
         "Tenir uns collons que se'ls trepitja"
       ]
@@ -2957,7 +2957,7 @@
         "Tenir els collons per corbata",
         "Tenir por de morir vestit",
         "Tenir un cor de gallina",
-        "Tenir uns collons de canari (de formiga, de mosquit, de pinsà, etc)",
+        "Tenir uns collons de canari (de formiga, de mosquit, de pinsà, etc.)",
         "Tremolar com una fulla d'arbre",
         "Valent de dents"
       ]
@@ -3010,7 +3010,7 @@
       "parent": "2. TRETS DE LA PERSONALITAT",
       "mots": [
         "assassí -ina",
-        "bàrbar (mi f)",
+        "bàrbar (m i f)",
         "bèstia (m i f)",
         "botxí (m)",
         "cafre (m)",
@@ -3088,7 +3088,7 @@
       ]
     },
     {
-      "name": "DESENTÈS, fe-se el",
+      "name": "DESENTÈS, fer-se el",
       "parent": "2. TRETS DE LA PERSONALITAT",
       "frases fetes": [
         "Dir-se Pere",
@@ -3140,7 +3140,7 @@
         "Fer l'enze",
         "Fer l'oncle",
         "Fer l'orni",
-        "Fer l'ós",
+        "Fer l'os",
         "Fer lo safraner",
         "Fer orella sorda",
         "Fer orelles de cònsol",
@@ -3250,7 +3250,7 @@
         "janfotris (m)",
         "janfúmer (m)",
         "llàntia (m i f, arg)",
-        "llocot (m,)",
+        "llocot (m)",
         "malànima (m i f)",
         "mala-sang (m i f)",
         "mala-sort (m i f)",
@@ -3447,7 +3447,7 @@
         "Maliciós com una mula boja",
         "Mal pensat com un sord",
         "Merèixer més llenya que un ase de marxant",
-        "No haver trencat mai cap plat (iròn.)",
+        "No haver trencat mai cap plat (iròn)",
         "No ser el millor gra de la taleca",
         "No tenir ànima",
         "No tenir cor",
@@ -3695,7 +3695,7 @@
         "Callat com un mussol",
         "Callat com una aixeta",
         "D'home que anda* moix com gat i de vent que entra per forat, Déu te guard",
-        "D'home que no parla i de ca que no lladra, 'liberanos Domine'",
+        "D'home que no parla i de ca que no lladra, \"liberanos Domine\"",
         "Encantat com un enze",
         "Encantat com un gos en una fleca",
         "Encantat (o ensopit) com un mussol",
@@ -3815,7 +3815,7 @@
         "Tenir oriols al cap",
         "Tenir pardalets al cap",
         "Tenir vent al cap (o molt de vent al cap o el cap ple de vent)",
-        "Vés a caçar xibeques",
+        "Ves a caçar xibeques",
         "Viure a la lluna",
         "Viure d'il·lusions"
       ]
@@ -3894,7 +3894,7 @@
         "morrotis (m i f)",
         "morrotós -osa",
         "morrut -uda",
-        "mosquejat -ada (adj col)",
+        "mosquejat -ada (adj, col)",
         "nic niga (Illes)",
         "nyic nyiga (Illes)",
         "orellut -uda",
@@ -3931,7 +3931,7 @@
         "xascós -osa (cast)"
       ],
       "locucions": [
-        "cara d'arrrais",
+        "cara d'arrais",
         "cara de desmamar criatures",
         "cara de malmirrós",
         "cara de pocs amics",
@@ -4124,7 +4124,7 @@
         "ganut -uda",
         "gavatxó -ona",
         "golafre (m i f)",
-        "goliard (m. ant)",
+        "goliard (m, ant)",
         "golut -uda",
         "gorjut -uda",
         "llepadits (m)",
@@ -4194,7 +4194,7 @@
         "environat -ada (ant)",
         "fals -a",
         "fariseu",
-        "felló -ona (ant.)",
+        "felló -ona (ant)",
         "gandungues (m)",
         "ganyó -ona",
         "hipòcrita (m i f)",
@@ -4275,7 +4275,7 @@
         "amormat -ada (arg, cast)",
         "animeta (f)",
         "apàtic -a",
-        "atontat -ada (col. cast)",
+        "atontat -ada (col, cast)",
         "aturat -ada",
         "babau (m)",
         "baboi -oia",
@@ -4490,9 +4490,9 @@
         "Ofegar-se en un got d'aigua (en un didal d'aigua)",
         "On vas Pol? On l'ase vol",
         "Santi de guixi, que no caga ni pixi, ni foti milagri",
-        "Semblar la Mare de Déu de l'Empenta (iròn.)",
+        "Semblar la Mare de Déu de l'Empenta (iròn)",
         "Semblar que no ha trencat mai cap plat ni cap olla",
-        "Semblar (o ser) un pregadéu de rostoll",
+        "Semblar (o ser) un pregadeu de rostoll",
         "Semblar una melba",
         "Semblar una òliba encantada",
         "Ser flac de caràcter",
@@ -4524,7 +4524,7 @@
         "menfotista (m i f)",
         "panxacontent (m i f)",
         "panxacontenta (m i f)",
-        "passota (m i f, arf)",
+        "passota (m i f, arg)",
         "santceloni (m, Catalunya Nord) [indiferent a tot]",
         "sarcelonis (m, Catalunya Nord)",
         "tantmenfotista (m i f)"
@@ -4582,7 +4582,7 @@
       ],
       "locucions": [
         "bec groc",
-        "bóta buida vinagrera",
+        "bota buida vinagrera",
         "fesol cuitó",
         "fluix de boca",
         "fluix de llengua",
@@ -4708,7 +4708,7 @@
       ],
       "locucions": [
         "bona finca (iròn)",
-        "bona peça (iron)",
+        "bona peça (iròn)",
         "cap boig",
         "cap buit",
         "cap de trons",
@@ -4893,7 +4893,7 @@
         "roda-soques (m i f)",
         "rodet (m i f)",
         "saltamarges (m i f)",
-        "saltimbanqui (mi f)",
+        "saltimbanqui (m i f)",
         "taravella (m i f)",
         "traficó (m)",
         "traficot (m) [esp. nen]"
@@ -4951,7 +4951,7 @@
       "frases fetes": [
         "Menjar prinyons pelats",
         "Semblar la fàstics",
-        "Semblar la 'no m'esquitxis'"
+        "Semblar la \"no m'esquitxis\""
       ]
     },
     {
@@ -5112,7 +5112,7 @@
         "Mentir (algú) tant alt com és",
         "No poder-se creure ni de les veritats (d'algú)",
         "Qui molt parla, molt ment",
-        "S' atrapa més aviat un mentider que un coix",
+        "S'atrapa més aviat un mentider que un coix",
         "Semblar el Vidal de la Palma [exagerat i poc fidel]",
         "Ser més embustero* que en Maians",
         "Ser més embustero* que en Moreu",
@@ -5145,7 +5145,7 @@
         "angoni (m i f, Catalunya Nord)",
         "apelagós -osa",
         "arracada (f)",
-        "banyarriquer (m Illes)",
+        "banyarriquer (m, Illes)",
         "borinot (m)",
         "bufagaites (m)",
         "canorga (f, Catalunya Nord)",
@@ -5251,7 +5251,7 @@
         "torracollons (m i f)",
         "torrafaves (m i f)",
         "torrapipes (m i f)",
-        "traste (m) (m i f)",
+        "traste (m)",
         "trasto (m)",
         "tudesco (m, Catalunya Nord)",
         "unflapipes (m i f, Catalunya Nord)",
@@ -5555,7 +5555,7 @@
         "Semblar la dama Joana",
         "Semblar la geganta de Sants",
         "Semblar l'altar de Pals",
-        "Semblar la Mare de déu de Rodés, que com més aparenta més leda és",
+        "Semblar la Mare de Déu de Rodés, que com més aparenta més leda és",
         "Semblar l'Anneta dels anells",
         "Semblar la Paula dels Llaços",
         "Semblar la pubilleta de Roca",
@@ -5594,7 +5594,7 @@
         "Tirar els pets més alts que el cul",
         "Tocar amb els dits el cel",
         "Venir de ca l'Alabau",
-        "Voler ser en Jordi (o jo sóc en Jordi!)",
+        "Voler ser en Jordi (o jo soc en Jordi!)",
         "Voler sortir a la foto [aplicat esp. als polítics]"
       ]
     },
@@ -5709,7 +5709,7 @@
         "Grunys més que un cargol de premsa de lliura!",
         "Encara que li traguessen els ulls, no estaria content (iròn)",
         "Ser la nota discordant",
-        "Ser (o ternir) l'esperit de contradicció",
+        "Ser (o tenir) l'esperit de contradicció",
         "Sospira l'Anneta i té el morro a l'aixeta"
       ]
     },
@@ -5895,7 +5895,7 @@
         "entercat -ada",
         "entestat -ada",
         "fanàtic -ica",
-        "marrà, -ana [esp. aplicat a una criatura]",
+        "marrà -ana [esp. aplicat a una criatura]",
         "marranàs -assa",
         "marrec (m) [aplicat a una criatura]",
         "morrofort -a",
@@ -5946,7 +5946,7 @@
       "frases fetes": [
         "Aguantar el punt",
         "Aguantar les tenes",
-        "Anar a pinyó fixe",
+        "Anar a pinyó fix",
         "Cantar els goigs de sant tornem-hi",
         "De Callosa és l'home!",
         "Dur el cap tapat",
@@ -5954,7 +5954,7 @@
         "Ficar el cap al cove",
         "Ficar el cap a l'olla",
         "Ficar la banya en un forat",
-        "Ficar-se a al barretina (una idea)",
+        "Ficar-se a la barretina (una idea)",
         "Ficar-se al barret",
         "Ficar-se al carbassot",
         "Haver après (una cosa) en dijous",
@@ -6008,7 +6008,7 @@
         "subornat -ada",
         "traïdor -a",
         "traïdorenc -a",
-        "traidoresc -a",
+        "traïdoresc -a",
         "venut -uda"
       ],
       "locucions": [
@@ -6118,7 +6118,7 @@
         "No frisar mai, com es enamorats de na Pereta",
         "No posar-se pedres (o cap pedra) al fetge",
         "No tenir sang a les venes",
-        "Semblat la sogra de sant Pere",
+        "Semblar la sogra de sant Pere",
         "Semblar [algú] que vagi a cercar la mort",
         "Ser bo per anar a buscar la mort",
         "Ser bo per anar a prop i tornar vespre",
@@ -6144,7 +6144,7 @@
         "Tenir un fetge com un ase",
         "Tenir un fetge com una romeguera",
         "Tirar-s'ho a l'esquena [despreocupar-se]",
-        "Tirar-s'ho al darrera [despreocupar-se]",
+        "Tirar-s'ho al darrere [despreocupar-se]",
         "Va lleuger com aquell ocell que li diuen bou (iròn)"
       ]
     },
@@ -6323,7 +6323,7 @@
       "parent": "Apèndix",
       "mots": [
         "aumanac (m, Catalunya Nord)",
-        "desagraït -ida",
+        "desagraït -ïda",
         "ingrat -a",
         "malagraït -ïda"
       ],
@@ -6384,7 +6384,7 @@
         "Quedar com l'enze del miracle",
         "Ser distret",
         "Tenir el cap a can Pistraus",
-        "Tenir el cap ala lluna",
+        "Tenir el cap a la lluna",
         "Tenir el cap a passeig",
         "Tenir el cap a tres quarts de quinze",
         "Tenir els ulls al clatell",
@@ -6409,7 +6409,7 @@
       "name": "Excèntric",
       "parent": "Apèndix",
       "mots": [
-        "friqui (arg. jove)"
+        "friqui (arg jove)"
       ],
       "frases fetes": [
         "Barret de rialles",
@@ -6790,7 +6790,7 @@
         "arganell (m, Illes)",
         "arriot (m, Illes)",
         "arrodit -ida (Catalunya Nord)",
-        "arrucat-ada",
+        "arrucat -ada",
         "ase (m)",
         "asplàquena (m i f) [esplàquena]",
         "assimplat -ada",
@@ -6853,7 +6853,7 @@
         "beco (m)",
         "becó -ona",
         "beduí -uina (Illes)",
-        "beduu (m) (Illes)",
+        "beduu (m, Illes)",
         "bèmio -a",
         "benagai -a (País Valencià)",
         "benedicto (m)",
@@ -7107,10 +7107,9 @@
         "guilopo -a",
         "idiota (m i f)",
         "imbècil (m i f)",
-        "imbecil (m i f)",
         "imbecil·le (m i f)",
         "incapaç (m i f)",
-        "incromprensiu -iva",
+        "incomprensiu -iva",
         "indiot (m)",
         "inepte -a",
         "infeliç (m i f)",
@@ -7233,7 +7232,7 @@
         "pardala (f, Illes)",
         "pardalango (m, Illes)",
         "pardalarro (m, Illes)",
-        "pardalera (m Illes)",
+        "pardalera (m, Illes)",
         "paretjal (m i f, Illes)",
         "pastanaga (m i f)",
         "pastera (f)",
@@ -7281,7 +7280,7 @@
         "queuma (m i f, Illes)",
         "quili (m, arg)",
         "quílic (m, arg)",
-        "quinyol, -a (Catalunya Nord)",
+        "quinyol -a (Catalunya Nord)",
         "rabassa (m, Illes)",
         "reble (m, Illes)",
         "renoca (f)",
@@ -7747,7 +7746,7 @@
         "Ser més tonto* que una ceba (grillada)",
         "Ser més tonto* que una cigala borda",
         "Ser més tonto* que una esquella",
-        "Ser més tonto* que una galllina",
+        "Ser més tonto* que una gallina",
         "Ser més tonto* que una guatlla mirant-se a l'espill",
         "Ser més tonto* que una patata vella",
         "Ser més totxo que un gripau",
@@ -8085,7 +8084,7 @@
         "tetó (m)",
         "tetós -osa",
         "tirot-lirot (m)",
-        "titol (m, Illes)",
+        "títol (m, Illes)",
         "tocaboires (m i f)",
         "tocacampanes (m i f)",
         "toca-sardanes (m)",
@@ -8231,7 +8230,7 @@
         "No saber el que s'empatolla",
         "No saber on es toca",
         "No saber per on es navega",
-        "No saber que és matgenca",
+        "No saber què és matgenca",
         "No tocar enlloc",
         "No tocar pilota",
         "Parlar a la babalà",
@@ -8277,7 +8276,7 @@
         "cistellot (m)",
         "closca (m i f)",
         "còdol (m)",
-        "cudol (m, Pais Valencià)",
+        "cudol (m, País Valencià)",
         "desmanicat -ada",
         "espès -essa",
         "gamarús -ussa",
@@ -8415,7 +8414,7 @@
         "Venir de l'Estall",
         "Venir (o baixar) de l'hort",
         "Venir de sa Marjal",
-        "Vés a cal manescal que et posi ferradures!"
+        "Ves a cal manescal que et posi ferradures!"
       ]
     },
     {
@@ -8432,7 +8431,7 @@
         "desenfreït -ïda",
         "desfregat -ada",
         "desvergonyit -ida",
-        "enfereït -ida",
+        "enfereït -ïda",
         "escambellot (m)",
         "frontat -ada (gal, Catalunya Nord)",
         "gamberro -a (cast)",
@@ -8647,13 +8646,13 @@
         "bèstia fastigosa",
         "cap de mastre",
         "cara de màstic",
-        "cara de poca-vergonya",
+        "cara de pocavergonya",
         "dragó de forat",
         "gat de masia",
         "gos pagès",
         "mul somerí",
         "ocell de gàbia",
-        "ós marí [encara per civilitzar]",
+        "os marí [encara per civilitzar]",
         "pagès merdós",
         "poc distingit",
         "pocs modos*"
@@ -8946,7 +8945,7 @@
         "dormillós -osa",
         "dropo -a",
         "dròpol -a",
-        "dròpul-a",
+        "dròpul -a",
         "dropando (m)",
         "engalvant (m)",
         "engorronit -ida",
@@ -9028,7 +9027,7 @@
         "poltró -ona",
         "putifeina (m i f)",
         "puto (m, Illes)",
-        "ràcano (m, cast arg militar)",
+        "ràcano (m, cast, arg militar)",
         "relliu (m, Illes)",
         "ronsa (m i f)",
         "ronseguer -a",
@@ -9042,7 +9041,7 @@
         "sorn -a",
         "taül (m)",
         "titeretit (m)",
-        "tomata (m, esp noi)",
+        "tomata (m, esp. noi)",
         "torrapipes (m)",
         "vagamundassa (f, cast)",
         "vagariu (m)",
@@ -9296,7 +9295,7 @@
         "Ser més inútil que es ploure dins la mar",
         "Ser més inútil que un cendrer en una moto*",
         "Ser un Adam",
-        "Ser un advocat (metge, etc) se secà",
+        "Ser un advocat (metge, etc.) de secà",
         "Ser un llum",
         "Ser un zero a l'esquerra",
         "Ser una eina que no mereix mànec",
@@ -9544,7 +9543,7 @@
       "name": "Administrador",
       "parent": "5.4 PROFESSIONS I ACTIVITATS",
       "refranys": [
-        "Administrador, viu bé i a morir en presó vé"
+        "Administrador, viu bé i a morir en presó ve"
       ]
     },
     {
@@ -9670,7 +9669,7 @@
       "name": "Borsista mal informat",
       "parent": "Borsista",
       "mots": [
-        "verdum cec (m. arg)"
+        "verdum cec (m, arg)"
       ]
     },
     {
@@ -9752,8 +9751,7 @@
       "name": "Comerciant de roba ordinària",
       "parent": "Comerciant, botiguer",
       "mots": [
-        "Mot",
-        "mantegaire (m arg)"
+        "mantegaire (m, arg)"
       ]
     },
     {
@@ -10440,8 +10438,8 @@
         "mà de notari (iròn) [mà bruta de fems i de treballar la terra]"
       ],
       "refranys": [
-        "El pagès i la falsia varen nèixer el mateix dia",
-        "No és non pagès qui no trenca el promès"
+        "El pagès i la falsia varen néixer el mateix dia",
+        "No és bon pagès qui no trenca el promès"
       ]
     },
     {
@@ -10909,7 +10907,7 @@
         "No hi ha animal més traïdor, que una dona i una mula",
         "Dona i alsina, de cent una de fina (o alsina i dona, de cent una de bona)",
         "Dones i ases, perdició de cases",
-        "La figa, com la dona, quan torç el coll es bona"
+        "La figa, com la dona, quan torç el coll és bona"
       ]
     },
     {
@@ -11045,7 +11043,7 @@
       ],
       "frases fetes": [
         "Cagar encara verd",
-        "Com més poques barbes, més poca-vergonya",
+        "Com més poques barbes, més pocavergonya",
         "Gent jove, pa tou"
       ]
     },
@@ -11081,7 +11079,7 @@
         "conyet (f)",
         "garsa (f)",
         "iogurt (m) [joveneta atractiva]",
-        "lacasito (f,) [adolescent]",
+        "lacasito (f) [adolescent]",
         "titi (f, arg)"
       ]
     },
@@ -11177,7 +11175,7 @@
       "name": "Home qualsevol",
       "parent": "6.1 Persones per edat i sexe",
       "mots": [
-        "andova (m, arg.)",
+        "andova (m, arg)",
         "endoba",
         "fulano (m, cast)",
         "mano (m)",
@@ -11245,7 +11243,7 @@
       "name": "Germà",
       "parent": "6.2 Graus de parentiu",
       "mots": [
-        "caïm (m) (mal germà)"
+        "caïm (m) [mal germà]"
       ],
       "frases fetes": [
         "Amor de germà, amor de ca"
@@ -11284,7 +11282,7 @@
       "name": "Sogre -a",
       "parent": "6.2 Graus de parentiu",
       "frases fetes": [
-        "Carinyos* de sogra son com els dies de febrer: pocs i freds",
+        "Carinyos* de sogra són com els dies de febrer: pocs i freds",
         "La casa, obrada; la vinya, criada i la sogra plorada",
         "La sogra, bon foc la coga"
       ]
@@ -11379,7 +11377,7 @@
       "parent": "6.3 Estament social",
       "mots": [
         "aixafatolls (m i f)",
-        "aleluia (m i f)",
+        "al·leluia (m i f)",
         "botifarraire (f)",
         "botifarroner -a",
         "brivall (m)",
@@ -11565,7 +11563,7 @@
         "jambu (m, arg)",
         "pinxo (m)",
         "terne (m, arg)",
-        "valent (m. arg)"
+        "valent (m, arg)"
       ]
     },
     {
@@ -11644,7 +11642,7 @@
       ],
       "locucions": [
         "baix poble",
-        "el bo i millor de cada casa (iron)",
+        "el bo i millor de cada casa (iròn)",
         "gent baixa",
         "gent de baixa estofa",
         "gent de baixa mà",
@@ -11708,7 +11706,7 @@
       ],
       "locucions": [
         "hereu penjat per un peu",
-        "hereu de béns se se'n guanya",
+        "hereu de béns si se'n guanya",
         "hereu de la torre-baixinera",
         "hereu de les vinyes ermes"
       ],
@@ -11720,7 +11718,7 @@
       "name": "Persona amb gustos de ric sense ser-ho",
       "parent": "6.3 Estament social",
       "mots": [
-        "mitjamèn (angl. Illes)"
+        "mitjamèn (angl, Illes)"
       ],
       "frases fetes": [
         "Perdre's un gran senyor",
@@ -11904,14 +11902,14 @@
         "La sort de Galta, que jugant tot sol perdia",
         "La sort del Peret de Valls, que li vingué l'indult després de penjat",
         "La sort del Sancarró, que pensava batre i bateren-lo",
-        "La última mona és sempre la que s'ofega",
+        "L'última mona és sempre la que s'ofega",
         "La ventura d'en Joan Cabessa, cornut i paga el beure",
         "La ventura de mossèn Macari, que de rector el van fer vicari",
         "Pagar els plats trencats",
         "Pondre-se-li el sol (o el sol a migdia)",
         "Portar merda a la sabata (o a l'espardenya)",
         "Prendre pel pito del sereno*",
-        "Quan l'home ha de ser desgraciat, fins el pa de li floreix al forn",
+        "Quan l'home ha de ser desgraciat, fins el pa se li floreix al forn",
         "Quan hom està de pega, fins amb els collons ensopega",
         "Ser el de Peguera",
         "Ser el pot de la pega",
@@ -12164,7 +12162,7 @@
         "porquer -a",
         "porquerol -a",
         "potiner -a",
-        "pregadéu (m)",
+        "pregadeu (m)",
         "rabosa (f)",
         "rango (m i f)",
         "ranguet (m i f)",
@@ -12249,7 +12247,7 @@
         "Com la neta (o la curiosa) d'Alió, que remenava l'olla amb l'escarpidor",
         "Com la neta de Capçanes, que portava la camisa set setmanes",
         "Com la neta de Tartareu, que remena l'olla amb el peu",
-        "Com la neta d'en Brossa, que matava els polls amb la llossa",
+        "Com la neta d'en Brossa, que matava els polls amb la llosa",
         "Com més brut és el porc més neta vol la soll",
         "Estar fet (o semblar) un Judes",
         "Estar fet una Maria bruta",
@@ -12268,7 +12266,7 @@
         "Més brut que un porc (de bassa)",
         "Més brut que una guilla",
         "Més negre que un escuraxemeneies",
-        "Neta com la tia Cinta, que remnava l'olla amb la pinta",
+        "Neta com la tia Cinta, que remenava l'olla amb la pinta",
         "Parèixer el frare de les taques",
         "Semblar en Pepet Gitano",
         "Semblar en Pere llànties",
@@ -12369,7 +12367,7 @@
         "menargues (m i f)",
         "milana (f, Illes)",
         "moixell (f)",
-        "nyarro (m. Illes)",
+        "nyarro (m, Illes)",
         "padella (f)",
         "palatreco (m)",
         "pallardo -a",
@@ -12390,7 +12388,7 @@
         "penjallós -osa",
         "pengellós -osa",
         "plantofa (f)",
-        "pregadéu (m)",
+        "pregadeu (m)",
         "presidiari (m)",
         "rango (m i f)",
         "ranguet (m i f)",
@@ -12482,7 +12480,7 @@
       "name": "Mal maquillat",
       "parent": "6.4 Aspecte físic",
       "mots": [
-        "cacatua (f esp. vella)",
+        "cacatua (f, esp. vella)",
         "cardo (m, cast)",
         "careto (m, arg)",
         "lloro (m)"
@@ -12587,7 +12585,7 @@
         "extravagant (m i f)",
         "fatxós -a",
         "fenícia (f)",
-        "hortera (m i f arg, cast)",
+        "hortera (m i f, arg, cast)",
         "nota (m, arg)",
         "notes (m, arg)",
         "notícies (m, arg)",
@@ -12777,7 +12775,7 @@
       ]
     },
     {
-      "name": "Embriac, -aga",
+      "name": "Embriac -aga",
       "parent": "6.5 Comportament",
       "mots": [
         "alatrencat -ada",
@@ -12798,7 +12796,7 @@
         "borrango -a",
         "borratxo -a",
         "borratxó -ona",
-        "borrratxot -a",
+        "borratxot -a",
         "buidaampolles (m i f)",
         "buidabarrals (m i f)",
         "buma (f)",
@@ -13136,7 +13134,7 @@
         "Empinar la botella",
         "Estar cec (cego) -ega",
         "Estar com un cup",
-        "Estar com una bóta",
+        "Estar com una bota",
         "Estar de festa",
         "Estar embolicat",
         "Estar enganxat",
@@ -13177,7 +13175,7 @@
         "Prendre una xispa",
         "Pujar el vi al cap",
         "Rodar el cap",
-        "Semblar una bóta (o una bóta de vuit càrregues)",
+        "Semblar una bota (o una bota de vuit càrregues)",
         "Sentir tocar el rotllo de Torelló",
         "Ser borratxo com el vi",
         "Ser borratxo com un francès",
@@ -13312,7 +13310,7 @@
       "mots": [
         "alacranat -ada",
         "animal (m i f)",
-        "animala (fcol)",
+        "animala (f, col)",
         "aviciat -ada",
         "bacó -ona",
         "baconet (m)",
@@ -13721,7 +13719,7 @@
         "buscona (f) [de carrer]",
         "busquinya (f)",
         "çàbia (f, ant)",
-        "call-girl (f, ang) [contractada per agència]",
+        "call-girl (f, angl) [contractada per agència]",
         "cameruta (f, arg, cast) [cambrera prostituïda]",
         "cantonera (f) [de carrer]",
         "carolina (f)",
@@ -13814,7 +13812,6 @@
         "putarrota (f)",
         "putassa (f)",
         "puteta (f)",
-        "putexta (f)",
         "putot (m) [puta barata]",
         "putota (f)",
         "quica (f)",
@@ -13863,7 +13860,7 @@
         "dona de mala vida",
         "dona de món",
         "dona del carrer d'en tenta (ant)",
-        "dona del carrer de trntaclaus (ant)",
+        "dona del carrer de trentaclaus (ant)",
         "dona del partit (ant)",
         "dona del públic (ant)",
         "dona errada",
@@ -13916,7 +13913,7 @@
         "coix (m) [que es comença a prostituir]",
         "coixo (m)",
         "gigoló (m)",
-        "prostituit (m)",
+        "prostituït (m)",
         "prostitut (m)",
         "puto (m)",
         "xapero (m)"
@@ -14488,7 +14485,7 @@
         "Ser de la crosta de baix",
         "Ser de la crosta dura",
         "Ser de la dreta cavernícola",
-        "+Ser del morro fort"
+        "Ser del morro fort"
       ]
     },
     {
@@ -14757,7 +14754,7 @@
         "sursumcorda"
       ],
       "locucions": [
-        "gent negre",
+        "gent negra",
         "gent de sotana",
         "ruc negre",
         "sac de carbó",
@@ -14837,7 +14834,7 @@
       "name": "Escolà",
       "parent": "7.3 Religió",
       "mots": [
-        "escuracanadelles (m humor)"
+        "escuracanadelles (m, humor)"
       ],
       "locucions": [
         "escombra de rector [vicari o escolà]",
@@ -15212,7 +15209,7 @@
       ],
       "locucions": [
         "Gelós com un sard",
-        "Traidor com un sard"
+        "Traïdor com un sard"
       ]
     },
     {

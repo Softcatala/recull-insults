@@ -1,3 +1,4 @@
+// Package core provides types and functions for core application logic.
 package core
 
 import (
