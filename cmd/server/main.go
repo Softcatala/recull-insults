@@ -40,7 +40,8 @@ func main() {
 	// ServeMux's default 404 is plain text; wrap it so unknown routes get the HTML page.
 	notFound := server.NotFoundHandler()
 	handler := http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if _, pattern := mux.Handler(r); pattern == "" {
+		_, pattern := mux.Handler(r)
+		if pattern == "" {
 			notFound.ServeHTTP(w, r)
 			return
 		}

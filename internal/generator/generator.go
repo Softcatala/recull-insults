@@ -10,6 +10,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"time"
 
 	brotli "github.com/molecule-man/go-brrr"
 	"github.com/softcatala/recull-insults/internal/core"
@@ -21,6 +22,9 @@ import (
 const (
 	outputDir = "build"
 )
+
+// buildDate is shared by all generated pages so their asset URLs are invalidated together.
+var buildDate = time.Now().UTC().Format("20060102-150405")
 
 // Options controls how the static site is generated.
 type Options struct {
@@ -50,7 +54,7 @@ func GenerateStaticSiteWithOptions(options Options) error {
 	}
 
 	log.Println("Generating home page...")
-	err = generateHomePage()
+	err = writeHTMLFile("index.html", core.CreateHomePageData())
 	if err != nil {
 		return fmt.Errorf("failed to generate home page: %w", err)
 	}
@@ -62,7 +66,7 @@ func GenerateStaticSiteWithOptions(options Options) error {
 	}
 
 	log.Println("Generating 404 page...")
-	err = generate404Page()
+	err = writeHTMLFile("404.html", core.Create404PageData())
 	if err != nil {
 		return fmt.Errorf("failed to generate 404 page: %w", err)
 	}
@@ -88,19 +92,11 @@ func GenerateStaticSiteWithOptions(options Options) error {
 	return nil
 }
 
-// generateHomePage generates the homepage (index.html).
-func generateHomePage() error {
-	pageData := core.CreateHomePageData()
-	return writeHTMLFile("index.html", pageData)
-}
-
 // generateStaticPages generates static pages as flat files.
 func generateStaticPages() error {
 	for _, page := range core.StaticPages {
-		pageData := core.CreateStaticPageData(page.Path, page.Title)
-
 		outputPath := page.Path + ".html"
-		err := writeHTMLFile(outputPath, pageData)
+		err := writeHTMLFile(outputPath, core.CreateStaticPageData(page.Path, page.Title))
 		if err != nil {
 			return fmt.Errorf("failed to generate page %s: %w", page.Path, err)
 		}
@@ -109,14 +105,9 @@ func generateStaticPages() error {
 	return nil
 }
 
-// generate404Page generates the 404 error page.
-func generate404Page() error {
-	pageData := core.Create404PageData()
-	return writeHTMLFile("404.html", pageData)
-}
-
 // writeHTMLFile writes a rendered HTML page to the output directory.
 func writeHTMLFile(relativePath string, data core.PageData) error {
+	data.AssetVersion = buildDate
 	fullPath := filepath.Join(outputDir, relativePath)
 	err := os.MkdirAll(filepath.Dir(fullPath), 0o755)
 	if err != nil {
@@ -211,21 +202,9 @@ func shouldCompress(path string) bool {
 }
 
 // compressFileGzip creates a pre-compressed .gz version of the given file.
-func compressFileGzip(filePath string, content []byte) (err error) {
-	gzPath := filePath + ".gz"
-	file, err := os.Create(gzPath)
-	if err != nil {
-		return fmt.Errorf("failed to create file: %w", err)
-	}
-
-	defer func() {
-		cerr := file.Close()
-		if cerr != nil && err == nil {
-			err = fmt.Errorf("failed to close file: %w", cerr)
-		}
-	}()
-
-	gzWriter, err := gzip.NewWriterLevel(file, gzip.BestCompression)
+func compressFileGzip(filePath string, content []byte) error {
+	var buf bytes.Buffer
+	gzWriter, err := gzip.NewWriterLevel(&buf, gzip.BestCompression)
 	if err != nil {
 		return fmt.Errorf("failed to create writer: %w", err)
 	}
@@ -240,40 +219,15 @@ func compressFileGzip(filePath string, content []byte) (err error) {
 		return fmt.Errorf("failed to close gzip writer: %w", err)
 	}
 
-	return nil
+	return os.WriteFile(filePath+".gz", buf.Bytes(), 0o644)
 }
 
 // compressFileBrotli creates a pre-compressed .br version of the given file.
-func compressFileBrotli(filePath string, content []byte) (err error) {
-	brPath := filePath + ".br"
-	file, err := os.Create(brPath)
+func compressFileBrotli(filePath string, content []byte) error {
+	compressed, err := brotli.Compress(content, brotli.BestCompression)
 	if err != nil {
-		return fmt.Errorf("failed to create file: %w", err)
+		return err
 	}
 
-	defer func() {
-		cerr := file.Close()
-		if cerr != nil && err == nil {
-			err = fmt.Errorf("failed to close file: %w", cerr)
-		}
-	}()
-
-	brWriter, err := brotli.NewWriter(file, brotli.BestCompression)
-	if err != nil {
-		return fmt.Errorf("failed to create writer: %w", err)
-	}
-
-	defer func() {
-		cerr := brWriter.Close()
-		if cerr != nil && err == nil {
-			err = fmt.Errorf("failed to close writer: %w", cerr)
-		}
-	}()
-
-	_, err = brWriter.Write(content)
-	if err != nil {
-		return fmt.Errorf("failed to write content: %w", err)
-	}
-
-	return nil
+	return os.WriteFile(filePath+".br", compressed, 0o644)
 }

@@ -20,11 +20,13 @@ func GetServerAddress() string {
 // Init loads all application data and initializes templates.
 // This function should be called once at startup by both the server and generator.
 func Init() error {
-	if err := loadMalnomsData("data/gentilicis.json"); err != nil {
+	err := loadMalnomsData("data/gentilicis.json")
+	if err != nil {
 		return fmt.Errorf("failed to load malnoms data: %w", err)
 	}
 
-	if err := loadInsultsData("data/insults.json"); err != nil {
+	err = loadInsultsData("data/insults.json")
+	if err != nil {
 		return fmt.Errorf("failed to load insults data: %w", err)
 	}
 
@@ -32,7 +34,6 @@ func Init() error {
 		"paren":   wrapGroups,
 		"bracket": wrapBrackets,
 	}
-	var err error
 	MainTemplate, err = template.New("main.html").Funcs(funcMap).ParseFS(templateFS, "templates/*.html", "templates/partials/*.html")
 	if err != nil {
 		return fmt.Errorf("failed to initialize templates: %w", err)
@@ -52,7 +53,8 @@ func loadMalnomsData(filePath string) error {
 	var data struct {
 		Entries []MalnomsEntry `json:"entries"`
 	}
-	if err := json.NewDecoder(f).Decode(&data); err != nil {
+	err = json.NewDecoder(f).Decode(&data)
+	if err != nil {
 		return fmt.Errorf("failed to decode JSON: %w", err)
 	}
 
@@ -97,7 +99,8 @@ func loadInsultsData(filePath string) error {
 	var data struct {
 		Entries []InsultsEntry `json:"entries"`
 	}
-	if err := json.NewDecoder(f).Decode(&data); err != nil {
+	err = json.NewDecoder(f).Decode(&data)
+	if err != nil {
 		return fmt.Errorf("failed to decode JSON: %w", err)
 	}
 

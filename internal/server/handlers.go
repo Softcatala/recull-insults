@@ -12,11 +12,7 @@ import (
 // It takes a path and title, which are used to populate the PageData struct.
 func BasicPageHandler(path, title string) http.HandlerFunc {
 	return func(w http.ResponseWriter, _ *http.Request) {
-		pageData := core.CreateStaticPageData(path, title)
-		err := core.MainTemplate.Execute(w, pageData)
-		if err != nil {
-			log.Printf("Error executing template: %v", err)
-		}
+		renderPage(w, core.CreateStaticPageData(path, title))
 	}
 }
 
@@ -24,10 +20,14 @@ func BasicPageHandler(path, title string) http.HandlerFunc {
 func NotFoundHandler() http.HandlerFunc {
 	return func(w http.ResponseWriter, _ *http.Request) {
 		w.WriteHeader(http.StatusNotFound)
-		pageData := core.Create404PageData()
-		err := core.MainTemplate.Execute(w, pageData)
-		if err != nil {
-			log.Printf("Error executing template: %v", err)
-		}
+		renderPage(w, core.Create404PageData())
+	}
+}
+
+// renderPage executes the main template and logs any rendering error.
+func renderPage(w http.ResponseWriter, pageData core.PageData) {
+	err := core.MainTemplate.Execute(w, pageData)
+	if err != nil {
+		log.Printf("Error executing template: %v", err)
 	}
 }
